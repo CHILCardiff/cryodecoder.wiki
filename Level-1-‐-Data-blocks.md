@@ -1,11 +1,13 @@
-This page describes Level 1 (L1) blocks in the CHIL packet format.
+This page describes Level 1 (L1) blocks in the CHIL packet format. As a minimum, each L1 block must contain the block identifier (1 byte) which describes the type of the L1 block and a payload length (1 byte) which describes the number of bytes to follow.
 
 ## List of valid L1 blocks
+The table below provides an overview of all of the valid L1 blocks. 
+
 | Block identifier | Length | Description                        |
-| ---------------- | ------ | ---------------------------------- |
-| 'C'              | 7      | EC, temperature and auxiliary data |
-| 'P'              | 13     | Keller pressure sensor data        |
-| 'A'              | 12     | LSM303AGR eCompass data            |
+| :--------------- | :----- | :--------------------------------- |
+| 'C' (`0x43`)     | 7      | EC, temperature and auxiliary data |
+| 'P' (`0x50`)     | 13     | Keller pressure sensor data        |
+| 'A' (`0x40`)     | 12     | LSM303AGR eCompass data            |
 
 ## `C` - EC, Temp. and Battery
 This is a common block across many - if not all - CHIL instruments to report electrical conductivity and temperature measurements. It also includes auxiliary data which describe the order of measurement and local battery voltage.
@@ -14,9 +16,9 @@ This is a common block across many - if not all - CHIL instruments to report ele
 | :------------- | :---------------- | :---------------------------- |
 | 1              | Block indentifier | 'C'                           |
 | 1              | Block length      | 7                             |
-| 1              | Sequence number   | 0 .. 255                      |
+| 1              | Sequence number   | 0 to 255                      |
 | 2              | Battery voltage   | 3890                          |
-| 2              | EC sensor         | 0 .. 4096                     |
+| 2              | EC sensor         | 0 to 4095                     |
 | 2              | TMP117            | 3200 (equivalent to 25 deg C) |
 
 ## `K` - Keller pressure sensor
