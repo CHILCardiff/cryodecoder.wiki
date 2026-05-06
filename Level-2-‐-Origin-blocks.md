@@ -17,7 +17,7 @@ The `M` block format has a 'wrapping' property in that the L1 blocks it describe
 | ?              | Payload of L1 blocks                 | `A`, `C`, `P` from Cryoegg |
 | 1              | MBus received signal strength (RSSI) | o to 255                   |
 
-# `R` - Receiver sensors
+## `R` - Receiver sensors
 This block format indicates that the payload of sensor data originates from sensors directly connected to the reporting device (which is described by a parent L3 block). As an example, the datalogger can report environmental variables (temperature, humidity, etc.), orientation and system power status using the `E`, `B` and `V` L1 blocks which describe parameters of the datalogger itself rather than the any instrument received by it.
 
 | Length (bytes) | Description          | Example                      |
