@@ -7,7 +7,7 @@ This page describes Level 1 (L1) blocks in the CHIL packet format.
 | 'P'              | 13     | Keller pressure sensor data        |
 | 'A'              | 12     | LSM303AGR eCompass data            |
 
-## `C` - Electrical conductivity, temperature and battery voltage
+## `C` - EC, Temp. and Battery
 This is a common block across many - if not all - CHIL instruments to report electrical conductivity and temperature measurements. It also includes auxiliary data which describe the order of measurement and local battery voltage.
 
 | Length (bytes) | Description       | Value or example              |
@@ -32,7 +32,7 @@ This block describes data from the Keller 4LD, 7LD and 7LHPD pressure sensors. A
 | 4              | Pressure min. scaling               | IEEE 754 float   |
 | 4              | Pressure max. scaling               | IEEE 754 float   |
 
-## 'A' - LSM303AGR eCompass data
+## `A` - LSM303AGR eCompass data
 This block represents data from the integrated magnetometer and accelerometer in the LSM303AGR eCompass sensor.
 
 | Length (bytes) | Description       | Example     |
