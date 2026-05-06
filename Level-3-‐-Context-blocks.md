@@ -10,7 +10,7 @@ As with all the block formats, each L3 block begins with an identifier and packe
 | 4              | Receiver ID              | 'P001'                                                      |
 | 4              | Timestamp (Unix encoded) | 827650680                                                   |
 | 1              | Receiver sequence number | 0 to 255                                                    |
-| ?              | Payload of L2 blocks     | See [Level 2 - Origin blocks](wiki/Level-2---Origin-blocks) |
+| ?              | Payload of L2 blocks     | See [Level 2 - Origin blocks](wiki/Level-2-‐-Origin-blocks) |
 
 ## `H` - Housekeeping context
 | Length (bytes) | Description                  | Example                                                     |
@@ -20,7 +20,7 @@ As with all the block formats, each L3 block begins with an identifier and packe
 | 4              | Receiver ID                  | 'T001'                                                      |
 | 4              | Timestamp (Unix encoded)     | 1287605400                                                  |
 | 1              | Housekeeping sequence number | 0 to 255                                                    |
-| ?              | Payload of L2 blocks         | See [Level 2 - Origin blocks](wiki/Level-2---Origin-blocks) | 
+| ?              | Payload of L2 blocks         | See [Level 2 - Origin blocks](wiki/Level-2-‐-Origin-blocks) | 
 
 ## Compatibility with older packet formats
 Older CHIL packet formats begin with the two-byte identifiers `C0`, `C1`, `W1` and `W2` for different generations of Cryoegg (`C`) and Cryowurst (`W`) packets respectively. We reserve the values `C` and `W` for the identifier of an L3 block so that if this value is encountered, it can be decoded using the original format.
