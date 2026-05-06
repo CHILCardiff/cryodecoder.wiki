@@ -93,7 +93,7 @@ This block reports data from the [CTi TILT-05](https://ctisensors.com/Documents/
 | 2              | Accelerometer X   | -2,000 to 2,000 |
 | 2              | Accelerometer Y   | -2,000 to 2,000 |
 | 2              | Accelerometer Z   | -2,000 to 2,000 |
-| 2              | Pitch             | TBD             |
-| 2              | Roll              | TBD             |
+| 2              | Pitch             | -1800 to 1800   |
+| 2              | Roll              | -1800 to 1800   |
 
-Accelerometer X, Y and Z are reported in units of mg.
+Accelerometer X, Y and Z are reported in units of mg. Pitch and roll are reported in units of one tenth of a degree.
