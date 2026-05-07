@@ -128,12 +128,12 @@ if present and enabled, it can report the power system status using an INA3221 c
 | :------------- | :-------------------------------- | :---------------- |
 | 1              | Block indentifier                 | 'V'               |
 | 1              | Block length                      | 14                |
+| 2              | Battery voltage divider ADC value | 0 to 65,535       |
 | 2              | Channel 1 shunt voltage           | -32,768 to 32,767 |
 | 2              | Channel 1 bus voltage             | -32,768 to 32,767 |
 | 2              | Channel 2 shunt voltage           | -32,768 to 32,767 |
 | 2              | Channel 2 bus voltage             | -32,768 to 32,767 |
 | 2              | Channel 3 shunt voltage           | -32,768 to 32,767 |
 | 2              | Channel 3 bus voltage             | -32,768 to 32,767 |
-| 2              | Battery voltage divider ADC value | 0 to 65,535       |
 
 LSB values of the shunt and bus voltages are 40 micro Volts.
